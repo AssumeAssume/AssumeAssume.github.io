@@ -191,9 +191,9 @@
   ],
   "awards": [
     {"year": "2024", "title": "Zhou Chuan Memorial Scholarship"},
-    {"year": "2023", "title": "National Scholarship for Doctoral Students"},
-    {"year": "2019", "title": "Outstanding Graduate, Dalian University of Technology"},
-    {"year": "2017", "title": "National Scholarship for Undergraduate Students"}
+    {"year": "2023", "title": "National Scholarship for Doctoral Students", "detail": "Awarded by China’s Ministry of Education to about 1% of doctoral students nationwide"},
+    {"year": "2019", "title": "Outstanding Graduate, Dalian University of Technology and Dalian City"},
+    {"year": "2017", "title": "National Scholarship for Undergraduate Students", "detail": "Awarded by China’s Ministry of Education to about 1% of undergraduates nationwide"}
   ],
   "presentations": [
     {"year": "2024", "title": "Cell Symposia: Functional RNAs", "detail": "Poster and poster teaser presentation"},

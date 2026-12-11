@@ -471,7 +471,8 @@ def render_service(profile):
 
 def cv_page(profile):
     listing = "".join(publication(profile, p, "../", full=True) for p in profile["publications"])
-    awards = "".join(f'<li><span>{esc(a["year"])}</span><div>{prose(a["title"])}</div></li>' for a in profile["awards"])
+    award = lambda a: f'<li><span>{esc(a["year"])}</span><div>{prose(a["title"])}' + (f'<p>{prose(a["detail"])}</p>' if a.get("detail") else '') + '</div></li>'
+    awards = "".join(award(a) for a in profile["awards"])
     talks = "".join(f'<li><span>{esc(a["year"])}</span><div><strong>{prose(a["title"])}</strong><p>{prose(a["detail"])}</p></div></li>' for a in profile["presentations"])
     items = lambda key: '<ul class="plain-list">' + "".join(f'<li>{prose(text)}</li>' for text in profile[key]) + '</ul>'
     canonical = profile['site_url'].rstrip('/') + '/cv/' if profile['site_url'] else ''
